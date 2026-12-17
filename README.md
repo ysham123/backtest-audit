@@ -1,26 +1,12 @@
-<p align="center">
-  <img src=".github/assets/banner.svg" alt="backtest-audit - Statistical backtest overfitting and selection-bias audit" width="100%" />
-</p>
+# backtest-audit
 
-<p align="center">
-  <a href="https://github.com/ysham123/backtest-audit/actions/workflows/tests.yml"><img src="https://github.com/ysham123/backtest-audit/actions/workflows/tests.yml/badge.svg" alt="Tests" /></a>
-  <img src="https://img.shields.io/badge/Python-3.11%2B-0F172A?style=flat-square&logo=python&logoColor=A78BFA" alt="Python" />
-  <img src="https://img.shields.io/badge/Metrics-DSR_%7C_PBO_%7C_SPA_%7C_RC-0F172A?style=flat-square" alt="Metrics" />
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0F172A?style=flat-square" alt="License: MIT" /></a>
-</p>
-
-<p align="center">
-  <a href="#key-results">Key results</a> ·
-  <a href="#figures">Figures</a> ·
-  <a href="#results-in-detail">Results in detail</a> ·
-  <a href="#methods">Methods</a> ·
-  <a href="#reproduce">Reproduce</a> ·
-  <a href="#limitations">Limitations</a>
-</p>
-
----
+[![Tests](https://github.com/ysham123/backtest-audit/actions/workflows/tests.yml/badge.svg)](https://github.com/ysham123/backtest-audit/actions/workflows/tests.yml)
+![Python](https://img.shields.io/badge/Python-3.11%2B-18181B?style=flat-square&logo=python&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/license-MIT-18181B?style=flat-square)](LICENSE)
 
 When many variants of a trading strategy are backtested and the best one is reported, its in-sample Sharpe ratio is biased upward by the selection itself, and a standard t-test on the winner is no longer valid. This repository implements the main corrections from the literature (Probabilistic and Deflated Sharpe Ratio, Probability of Backtest Overfitting via combinatorially symmetric cross-validation, White's Reality Check, Hansen's SPA test, and Bonferroni, Holm and Benjamini-Hochberg adjustments), checks on simulated data with a known answer how inflated naive results are and whether the corrections are calibrated, and then applies all of them to a 600-rule timing sweep on S&P composite monthly total returns from 1871 to 2023. Author: Yosef Shammout.
+
+[Key results](#key-results) · [Figures](#figures) · [Results in detail](#results-in-detail) · [Methods](#methods) · [Reproduce](#reproduce) · [Limitations](#limitations)
 
 ## Key results
 
